@@ -27,7 +27,8 @@ Flowise also support different environment variables to configure your instance.
 You can build the images for worker and main from scratch with:
 
 ```
-docker compose -f docker-compose-queue-source.yml up -d
+docker compose -f docker-compose-queue-source.yml down
+docker compose -f docker-compose-queue-source.yml up -d --build
 ```
 
 Monitor Health:
